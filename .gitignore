@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.useross
+*.sln.docstates
+
+# Claude
+.claude/
+
+# 编译输出
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+ipch/
+
+# 可执行与调试文件
+*.exe
+*.pdb
+*.ilk
+*.log
